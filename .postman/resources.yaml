@@ -1,0 +1,22 @@
+workspace:
+  id: 3a8c9061-b9cf-4dc4-9d8b-9324ff34d990
+localResources:
+  collections:
+    - ../postman/collections/[Baseline] payment-refund-api
+    - ../postman/collections/[Smoke] payment-refund-api
+    - ../postman/collections/[Contract] payment-refund-api
+  environments:
+    - ../postman/environments/prod.postman_environment.json
+  specs:
+    - ../specs/claims-processing-api-openapi.yaml
+    - ../specs/loan-origination-api-openapi.yaml
+    - ../specs/payment-refund-api-openapi.yaml
+cloudResources:
+  collections:
+    ../postman/collections/[Baseline] payment-refund-api: 60979812-2e671d0f-de43-4f0f-bfb1-f9458df94d08
+    ../postman/collections/[Smoke] payment-refund-api: 60979812-4ad01aaf-b54d-4556-b86a-ba4bf7c0e9ce
+    ../postman/collections/[Contract] payment-refund-api: 60979812-f48ef39c-91ba-4f40-8c65-ea03a33b6f19
+  environments:
+    ../postman/environments/prod.postman_environment.json: 60979812-b5ea903e-c42a-4ffc-8680-21363dfd9de3
+  specs:
+    ../specs/payment-refund-api-openapi.yaml: 917ac506-0d82-4630-af57-9244d015d3a4
