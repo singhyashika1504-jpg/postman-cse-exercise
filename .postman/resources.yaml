@@ -1,0 +1,22 @@
+workspace:
+  id: 7971a28a-587b-4952-9843-77fc31c30988
+localResources:
+  collections:
+    - ../postman/collections/[Baseline] yashika-payment-refund-service
+    - ../postman/collections/[Smoke] yashika-payment-refund-service
+    - ../postman/collections/[Contract] yashika-payment-refund-service
+  environments:
+    - ../postman/environments/prod.postman_environment.json
+  specs:
+    - ../specs/claims-processing-api-openapi.yaml
+    - ../specs/loan-origination-api-openapi.yaml
+    - ../specs/payment-refund-api-openapi.yaml
+cloudResources:
+  collections:
+    ../postman/collections/[Baseline] yashika-payment-refund-service: 60979812-2e5e7d5e-5aca-406d-8af6-320a9bef3e5b
+    ../postman/collections/[Smoke] yashika-payment-refund-service: 60979812-6f571389-6a27-4c14-ab97-e01cc2c78389
+    ../postman/collections/[Contract] yashika-payment-refund-service: 60979812-6aa58f6f-4dd6-49be-b5be-70c7f64dd29e
+  environments:
+    ../postman/environments/prod.postman_environment.json: 60979812-b77104a3-d803-4c17-aebe-71c9c512a101
+  specs:
+    ../specs/payment-refund-api-openapi.yaml: b2e415c4-99d8-4271-9cc0-e1bbcf5f1915

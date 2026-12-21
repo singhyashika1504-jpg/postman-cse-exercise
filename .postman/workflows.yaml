@@ -1,0 +1,8 @@
+workflows:
+  syncSpecToCollection:
+    - spec: ../specs/payment-refund-api-openapi.yaml
+      collection: ../postman/collections/[Baseline] yashika-payment-refund-service
+    - spec: ../specs/payment-refund-api-openapi.yaml
+      collection: ../postman/collections/[Smoke] yashika-payment-refund-service
+    - spec: ../specs/payment-refund-api-openapi.yaml
+      collection: ../postman/collections/[Contract] yashika-payment-refund-service
