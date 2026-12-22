@@ -34,6 +34,7 @@ runs:
         project-name: ${{ inputs.project-name }}
         spec-url: ${{ inputs.spec-url }}
         spec-path: ${{ inputs.spec-path }}
+        env-runtime-urls-json: '{"prod":"https://api.payments.example.com/v2"}'
         domain: ${{ inputs.domain }}
         requester-email: ${{ inputs.requester-email }}
         postman-api-key: ${{ inputs.postman-api-key }}
